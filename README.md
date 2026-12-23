@@ -1,42 +1,13 @@
-# sv
+# QuelArrondissement
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+Indique dans quel arrondissement ou quelle zone d'Île-de-France on se trouve, à partir de la géolocalisation
+([API Adresse](https://adresse.data.gouv.fr)).
 
-## Creating a project
+SvelteKit · Leaflet
 
-If you're seeing this, you've probably already done this step. Congrats!
-
-```sh
-# create a new project
-npx sv create my-app
-```
-
-To recreate this project with the same configuration:
+## Démarrage
 
 ```sh
-# recreate this project
-npx sv@0.13.0 create --template minimal --no-types --install npm whichborough
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
+npm install
 npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
 ```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
